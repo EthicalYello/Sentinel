@@ -1,229 +1,799 @@
-province_code,province_name,region,lat,lon,population_thousands,pathogen,pathogen_display,year,suitability_prob,currently_established,model_auc
-TO,Torino,Piemonte,45.07,7.69,2200,aedes_albopictus,Dengue (Aedes albopictus),present,0.035,1,0.897
-MI,Milano,Lombardia,45.46,9.19,3265,aedes_albopictus,Dengue (Aedes albopictus),present,0.081,1,0.897
-BG,Bergamo,Lombardia,45.69,9.67,1110,aedes_albopictus,Dengue (Aedes albopictus),present,0.181,0,0.897
-BS,Brescia,Lombardia,45.54,10.22,1265,aedes_albopictus,Dengue (Aedes albopictus),present,0.352,0,0.897
-VE,Venezia,Veneto,45.44,12.33,837,aedes_albopictus,Dengue (Aedes albopictus),present,0.9,1,0.897
-VR,Verona,Veneto,45.44,10.99,928,aedes_albopictus,Dengue (Aedes albopictus),present,0.788,1,0.897
-PD,Padova,Veneto,45.41,11.88,939,aedes_albopictus,Dengue (Aedes albopictus),present,0.432,1,0.897
-BO,Bologna,Emilia-Romagna,44.49,11.34,1014,aedes_albopictus,Dengue (Aedes albopictus),present,0.536,1,0.897
-MO,Modena,Emilia-Romagna,44.65,10.92,707,aedes_albopictus,Dengue (Aedes albopictus),present,0.511,1,0.897
-PR,Parma,Emilia-Romagna,44.8,10.33,458,aedes_albopictus,Dengue (Aedes albopictus),present,0.824,1,0.897
-RA,Ravenna,Emilia-Romagna,44.42,12.2,388,aedes_albopictus,Dengue (Aedes albopictus),present,0.96,1,0.897
-GE,Genova,Liguria,44.41,8.93,819,aedes_albopictus,Dengue (Aedes albopictus),present,0.668,1,0.897
-TS,Trieste,Friuli-Venezia Giulia,45.65,13.78,232,aedes_albopictus,Dengue (Aedes albopictus),present,0.934,1,0.897
-FI,Firenze,Toscana,43.77,11.25,985,aedes_albopictus,Dengue (Aedes albopictus),present,0.513,1,0.897
-PI,Pisa,Toscana,43.72,10.4,416,aedes_albopictus,Dengue (Aedes albopictus),present,0.854,1,0.897
-LI,Livorno,Toscana,43.55,10.31,326,aedes_albopictus,Dengue (Aedes albopictus),present,0.737,1,0.897
-RM,Roma,Lazio,41.9,12.5,4290,aedes_albopictus,Dengue (Aedes albopictus),present,0.753,1,0.897
-FR,Frosinone,Lazio,41.64,13.35,477,aedes_albopictus,Dengue (Aedes albopictus),present,0.694,1,0.897
-PG,Perugia,Umbria,43.11,12.39,644,aedes_albopictus,Dengue (Aedes albopictus),present,0.098,0,0.897
-AN,Ancona,Marche,43.62,13.51,461,aedes_albopictus,Dengue (Aedes albopictus),present,0.745,1,0.897
-AQ,L'Aquila,Abruzzo,42.35,13.4,296,aedes_albopictus,Dengue (Aedes albopictus),present,0.427,0,0.897
-PE,Pescara,Abruzzo,42.46,14.21,314,aedes_albopictus,Dengue (Aedes albopictus),present,0.42,1,0.897
-NA,Napoli,Campania,40.85,14.27,3000,aedes_albopictus,Dengue (Aedes albopictus),present,0.747,1,0.897
-SA,Salerno,Campania,40.68,14.77,1071,aedes_albopictus,Dengue (Aedes albopictus),present,0.902,1,0.897
-CE,Caserta,Campania,41.07,14.33,906,aedes_albopictus,Dengue (Aedes albopictus),present,0.986,1,0.897
-BA,Bari,Puglia,41.12,16.87,1224,aedes_albopictus,Dengue (Aedes albopictus),present,0.988,1,0.897
-LE,Lecce,Puglia,40.36,18.17,776,aedes_albopictus,Dengue (Aedes albopictus),present,0.896,1,0.897
-FG,Foggia,Puglia,41.46,15.55,600,aedes_albopictus,Dengue (Aedes albopictus),present,0.861,1,0.897
-PZ,Potenza,Basilicata,40.64,15.81,360,aedes_albopictus,Dengue (Aedes albopictus),present,0.184,0,0.897
-CS,Cosenza,Calabria,39.3,16.25,670,aedes_albopictus,Dengue (Aedes albopictus),present,0.924,1,0.897
-RC,Reggio Calabria,Calabria,38.11,15.66,525,aedes_albopictus,Dengue (Aedes albopictus),present,0.801,1,0.897
-CZ,Catanzaro,Calabria,38.91,16.59,350,aedes_albopictus,Dengue (Aedes albopictus),present,0.947,1,0.897
-PA,Palermo,Sicilia,38.12,13.36,1230,aedes_albopictus,Dengue (Aedes albopictus),present,0.944,1,0.897
-CT,Catania,Sicilia,37.51,15.08,1080,aedes_albopictus,Dengue (Aedes albopictus),present,0.955,1,0.897
-ME,Messina,Sicilia,38.19,15.55,597,aedes_albopictus,Dengue (Aedes albopictus),present,0.97,1,0.897
-SR,Siracusa,Sicilia,37.07,15.29,397,aedes_albopictus,Dengue (Aedes albopictus),present,0.892,1,0.897
-CA,Cagliari,Sardegna,39.22,9.12,416,aedes_albopictus,Dengue (Aedes albopictus),present,0.72,1,0.897
-SS,Sassari,Sardegna,40.73,8.56,480,aedes_albopictus,Dengue (Aedes albopictus),present,0.894,1,0.897
-TO,Torino,Piemonte,45.07,7.69,2200,aedes_albopictus,Dengue (Aedes albopictus),2030,0.033,1,0.897
-MI,Milano,Lombardia,45.46,9.19,3265,aedes_albopictus,Dengue (Aedes albopictus),2030,0.077,1,0.897
-BG,Bergamo,Lombardia,45.69,9.67,1110,aedes_albopictus,Dengue (Aedes albopictus),2030,0.172,0,0.897
-BS,Brescia,Lombardia,45.54,10.22,1265,aedes_albopictus,Dengue (Aedes albopictus),2030,0.338,0,0.897
-VE,Venezia,Veneto,45.44,12.33,837,aedes_albopictus,Dengue (Aedes albopictus),2030,0.892,1,0.897
-VR,Verona,Veneto,45.44,10.99,928,aedes_albopictus,Dengue (Aedes albopictus),2030,0.779,1,0.897
-PD,Padova,Veneto,45.41,11.88,939,aedes_albopictus,Dengue (Aedes albopictus),2030,0.421,1,0.897
-BO,Bologna,Emilia-Romagna,44.49,11.34,1014,aedes_albopictus,Dengue (Aedes albopictus),2030,0.522,1,0.897
-MO,Modena,Emilia-Romagna,44.65,10.92,707,aedes_albopictus,Dengue (Aedes albopictus),2030,0.497,1,0.897
-PR,Parma,Emilia-Romagna,44.8,10.33,458,aedes_albopictus,Dengue (Aedes albopictus),2030,0.814,1,0.897
-RA,Ravenna,Emilia-Romagna,44.42,12.2,388,aedes_albopictus,Dengue (Aedes albopictus),2030,0.957,1,0.897
-GE,Genova,Liguria,44.41,8.93,819,aedes_albopictus,Dengue (Aedes albopictus),2030,0.655,1,0.897
-TS,Trieste,Friuli-Venezia Giulia,45.65,13.78,232,aedes_albopictus,Dengue (Aedes albopictus),2030,0.928,1,0.897
-FI,Firenze,Toscana,43.77,11.25,985,aedes_albopictus,Dengue (Aedes albopictus),2030,0.504,1,0.897
-PI,Pisa,Toscana,43.72,10.4,416,aedes_albopictus,Dengue (Aedes albopictus),2030,0.848,1,0.897
-LI,Livorno,Toscana,43.55,10.31,326,aedes_albopictus,Dengue (Aedes albopictus),2030,0.73,1,0.897
-RM,Roma,Lazio,41.9,12.5,4290,aedes_albopictus,Dengue (Aedes albopictus),2030,0.746,1,0.897
-FR,Frosinone,Lazio,41.64,13.35,477,aedes_albopictus,Dengue (Aedes albopictus),2030,0.691,1,0.897
-PG,Perugia,Umbria,43.11,12.39,644,aedes_albopictus,Dengue (Aedes albopictus),2030,0.093,0,0.897
-AN,Ancona,Marche,43.62,13.51,461,aedes_albopictus,Dengue (Aedes albopictus),2030,0.736,1,0.897
-AQ,L'Aquila,Abruzzo,42.35,13.4,296,aedes_albopictus,Dengue (Aedes albopictus),2030,0.421,0,0.897
-PE,Pescara,Abruzzo,42.46,14.21,314,aedes_albopictus,Dengue (Aedes albopictus),2030,0.412,1,0.897
-NA,Napoli,Campania,40.85,14.27,3000,aedes_albopictus,Dengue (Aedes albopictus),2030,0.74,1,0.897
-SA,Salerno,Campania,40.68,14.77,1071,aedes_albopictus,Dengue (Aedes albopictus),2030,0.898,1,0.897
-CE,Caserta,Campania,41.07,14.33,906,aedes_albopictus,Dengue (Aedes albopictus),2030,0.985,1,0.897
-BA,Bari,Puglia,41.12,16.87,1224,aedes_albopictus,Dengue (Aedes albopictus),2030,0.977,1,0.897
-LE,Lecce,Puglia,40.36,18.17,776,aedes_albopictus,Dengue (Aedes albopictus),2030,0.836,1,0.897
-FG,Foggia,Puglia,41.46,15.55,600,aedes_albopictus,Dengue (Aedes albopictus),2030,0.795,1,0.897
-PZ,Potenza,Basilicata,40.64,15.81,360,aedes_albopictus,Dengue (Aedes albopictus),2030,0.134,0,0.897
-CS,Cosenza,Calabria,39.3,16.25,670,aedes_albopictus,Dengue (Aedes albopictus),2030,0.881,1,0.897
-RC,Reggio Calabria,Calabria,38.11,15.66,525,aedes_albopictus,Dengue (Aedes albopictus),2030,0.732,1,0.897
-CZ,Catanzaro,Calabria,38.91,16.59,350,aedes_albopictus,Dengue (Aedes albopictus),2030,0.92,1,0.897
-PA,Palermo,Sicilia,38.12,13.36,1230,aedes_albopictus,Dengue (Aedes albopictus),2030,0.919,1,0.897
-CT,Catania,Sicilia,37.51,15.08,1080,aedes_albopictus,Dengue (Aedes albopictus),2030,0.933,1,0.897
-ME,Messina,Sicilia,38.19,15.55,597,aedes_albopictus,Dengue (Aedes albopictus),2030,0.951,1,0.897
-SR,Siracusa,Sicilia,37.07,15.29,397,aedes_albopictus,Dengue (Aedes albopictus),2030,0.844,1,0.897
-CA,Cagliari,Sardegna,39.22,9.12,416,aedes_albopictus,Dengue (Aedes albopictus),2030,0.62,1,0.897
-SS,Sassari,Sardegna,40.73,8.56,480,aedes_albopictus,Dengue (Aedes albopictus),2030,0.844,1,0.897
-TO,Torino,Piemonte,45.07,7.69,2200,aedes_albopictus,Dengue (Aedes albopictus),2050,0.046,1,0.897
-MI,Milano,Lombardia,45.46,9.19,3265,aedes_albopictus,Dengue (Aedes albopictus),2050,0.106,1,0.897
-BG,Bergamo,Lombardia,45.69,9.67,1110,aedes_albopictus,Dengue (Aedes albopictus),2050,0.228,0,0.897
-BS,Brescia,Lombardia,45.54,10.22,1265,aedes_albopictus,Dengue (Aedes albopictus),2050,0.42,0,0.897
-VE,Venezia,Veneto,45.44,12.33,837,aedes_albopictus,Dengue (Aedes albopictus),2050,0.921,1,0.897
-VR,Verona,Veneto,45.44,10.99,928,aedes_albopictus,Dengue (Aedes albopictus),2050,0.833,1,0.897
-PD,Padova,Veneto,45.41,11.88,939,aedes_albopictus,Dengue (Aedes albopictus),2050,0.507,1,0.897
-BO,Bologna,Emilia-Romagna,44.49,11.34,1014,aedes_albopictus,Dengue (Aedes albopictus),2050,0.608,1,0.897
-MO,Modena,Emilia-Romagna,44.65,10.92,707,aedes_albopictus,Dengue (Aedes albopictus),2050,0.584,1,0.897
-PR,Parma,Emilia-Romagna,44.8,10.33,458,aedes_albopictus,Dengue (Aedes albopictus),2050,0.861,1,0.897
-RA,Ravenna,Emilia-Romagna,44.42,12.2,388,aedes_albopictus,Dengue (Aedes albopictus),2050,0.97,1,0.897
-GE,Genova,Liguria,44.41,8.93,819,aedes_albopictus,Dengue (Aedes albopictus),2050,0.729,1,0.897
-TS,Trieste,Friuli-Venezia Giulia,45.65,13.78,232,aedes_albopictus,Dengue (Aedes albopictus),2050,0.948,1,0.897
-FI,Firenze,Toscana,43.77,11.25,985,aedes_albopictus,Dengue (Aedes albopictus),2050,0.59,1,0.897
-PI,Pisa,Toscana,43.72,10.4,416,aedes_albopictus,Dengue (Aedes albopictus),2050,0.888,1,0.897
-LI,Livorno,Toscana,43.55,10.31,326,aedes_albopictus,Dengue (Aedes albopictus),2050,0.793,1,0.897
-RM,Roma,Lazio,41.9,12.5,4290,aedes_albopictus,Dengue (Aedes albopictus),2050,0.806,1,0.897
-FR,Frosinone,Lazio,41.64,13.35,477,aedes_albopictus,Dengue (Aedes albopictus),2050,0.76,1,0.897
-PG,Perugia,Umbria,43.11,12.39,644,aedes_albopictus,Dengue (Aedes albopictus),2050,0.127,0,0.897
-AN,Ancona,Marche,43.62,13.51,461,aedes_albopictus,Dengue (Aedes albopictus),2050,0.798,1,0.897
-AQ,L'Aquila,Abruzzo,42.35,13.4,296,aedes_albopictus,Dengue (Aedes albopictus),2050,0.508,0,0.897
-PE,Pescara,Abruzzo,42.46,14.21,314,aedes_albopictus,Dengue (Aedes albopictus),2050,0.499,1,0.897
-NA,Napoli,Campania,40.85,14.27,3000,aedes_albopictus,Dengue (Aedes albopictus),2050,0.802,1,0.897
-SA,Salerno,Campania,40.68,14.77,1071,aedes_albopictus,Dengue (Aedes albopictus),2050,0.926,1,0.897
-CE,Caserta,Campania,41.07,14.33,906,aedes_albopictus,Dengue (Aedes albopictus),2050,0.99,1,0.897
-BA,Bari,Puglia,41.12,16.87,1224,aedes_albopictus,Dengue (Aedes albopictus),2050,0.983,1,0.897
-LE,Lecce,Puglia,40.36,18.17,776,aedes_albopictus,Dengue (Aedes albopictus),2050,0.879,1,0.897
-FG,Foggia,Puglia,41.46,15.55,600,aedes_albopictus,Dengue (Aedes albopictus),2050,0.846,1,0.897
-PZ,Potenza,Basilicata,40.64,15.81,360,aedes_albopictus,Dengue (Aedes albopictus),2050,0.18,0,0.897
-CS,Cosenza,Calabria,39.3,16.25,670,aedes_albopictus,Dengue (Aedes albopictus),2050,0.913,1,0.897
-RC,Reggio Calabria,Calabria,38.11,15.66,525,aedes_albopictus,Dengue (Aedes albopictus),2050,0.795,1,0.897
-CZ,Catanzaro,Calabria,38.91,16.59,350,aedes_albopictus,Dengue (Aedes albopictus),2050,0.942,1,0.897
-PA,Palermo,Sicilia,38.12,13.36,1230,aedes_albopictus,Dengue (Aedes albopictus),2050,0.941,1,0.897
-CT,Catania,Sicilia,37.51,15.08,1080,aedes_albopictus,Dengue (Aedes albopictus),2050,0.952,1,0.897
-ME,Messina,Sicilia,38.19,15.55,597,aedes_albopictus,Dengue (Aedes albopictus),2050,0.965,1,0.897
-SR,Siracusa,Sicilia,37.07,15.29,397,aedes_albopictus,Dengue (Aedes albopictus),2050,0.885,1,0.897
-CA,Cagliari,Sardegna,39.22,9.12,416,aedes_albopictus,Dengue (Aedes albopictus),2050,0.698,1,0.897
-SS,Sassari,Sardegna,40.73,8.56,480,aedes_albopictus,Dengue (Aedes albopictus),2050,0.885,1,0.897
-TO,Torino,Piemonte,45.07,7.69,2200,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.992,1,0.983
-MI,Milano,Lombardia,45.46,9.19,3265,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.987,1,0.983
-BG,Bergamo,Lombardia,45.69,9.67,1110,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.986,1,0.983
-BS,Brescia,Lombardia,45.54,10.22,1265,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.979,1,0.983
-VE,Venezia,Veneto,45.44,12.33,837,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.978,1,0.983
-VR,Verona,Veneto,45.44,10.99,928,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.96,1,0.983
-PD,Padova,Veneto,45.41,11.88,939,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.954,1,0.983
-BO,Bologna,Emilia-Romagna,44.49,11.34,1014,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.931,1,0.983
-MO,Modena,Emilia-Romagna,44.65,10.92,707,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.955,1,0.983
-PR,Parma,Emilia-Romagna,44.8,10.33,458,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.947,1,0.983
-RA,Ravenna,Emilia-Romagna,44.42,12.2,388,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.796,1,0.983
-GE,Genova,Liguria,44.41,8.93,819,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.889,1,0.983
-TS,Trieste,Friuli-Venezia Giulia,45.65,13.78,232,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.965,1,0.983
-FI,Firenze,Toscana,43.77,11.25,985,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.571,1,0.983
-PI,Pisa,Toscana,43.72,10.4,416,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.521,0,0.983
-LI,Livorno,Toscana,43.55,10.31,326,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.593,0,0.983
-RM,Roma,Lazio,41.9,12.5,4290,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.212,0,0.983
-FR,Frosinone,Lazio,41.64,13.35,477,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.113,0,0.983
-PG,Perugia,Umbria,43.11,12.39,644,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.938,1,0.983
-AN,Ancona,Marche,43.62,13.51,461,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.746,1,0.983
-AQ,L'Aquila,Abruzzo,42.35,13.4,296,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.403,1,0.983
-PE,Pescara,Abruzzo,42.46,14.21,314,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.45,0,0.983
-NA,Napoli,Campania,40.85,14.27,3000,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.085,0,0.983
-SA,Salerno,Campania,40.68,14.77,1071,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.099,0,0.983
-CE,Caserta,Campania,41.07,14.33,906,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.107,0,0.983
-BA,Bari,Puglia,41.12,16.87,1224,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.099,0,0.983
-LE,Lecce,Puglia,40.36,18.17,776,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.036,0,0.983
-FG,Foggia,Puglia,41.46,15.55,600,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.041,0,0.983
-PZ,Potenza,Basilicata,40.64,15.81,360,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.067,0,0.983
-CS,Cosenza,Calabria,39.3,16.25,670,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.009,0,0.983
-RC,Reggio Calabria,Calabria,38.11,15.66,525,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.002,0,0.983
-CZ,Catanzaro,Calabria,38.91,16.59,350,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.004,0,0.983
-PA,Palermo,Sicilia,38.12,13.36,1230,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.001,0,0.983
-CT,Catania,Sicilia,37.51,15.08,1080,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.001,0,0.983
-ME,Messina,Sicilia,38.19,15.55,597,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.002,0,0.983
-SR,Siracusa,Sicilia,37.07,15.29,397,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.0,0,0.983
-CA,Cagliari,Sardegna,39.22,9.12,416,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.015,0,0.983
-SS,Sassari,Sardegna,40.73,8.56,480,ixodes_ricinus,Lyme (Ixodes ricinus),present,0.04,0,0.983
-TO,Torino,Piemonte,45.07,7.69,2200,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.99,1,0.983
-MI,Milano,Lombardia,45.46,9.19,3265,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.983,1,0.983
-BG,Bergamo,Lombardia,45.69,9.67,1110,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.981,1,0.983
-BS,Brescia,Lombardia,45.54,10.22,1265,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.972,1,0.983
-VE,Venezia,Veneto,45.44,12.33,837,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.971,1,0.983
-VR,Verona,Veneto,45.44,10.99,928,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.947,1,0.983
-PD,Padova,Veneto,45.41,11.88,939,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.939,1,0.983
-BO,Bologna,Emilia-Romagna,44.49,11.34,1014,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.91,1,0.983
-MO,Modena,Emilia-Romagna,44.65,10.92,707,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.941,1,0.983
-PR,Parma,Emilia-Romagna,44.8,10.33,458,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.93,1,0.983
-RA,Ravenna,Emilia-Romagna,44.42,12.2,388,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.744,1,0.983
-GE,Genova,Liguria,44.41,8.93,819,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.856,1,0.983
-TS,Trieste,Friuli-Venezia Giulia,45.65,13.78,232,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.953,1,0.983
-FI,Firenze,Toscana,43.77,11.25,985,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.502,1,0.983
-PI,Pisa,Toscana,43.72,10.4,416,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.45,0,0.983
-LI,Livorno,Toscana,43.55,10.31,326,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.524,0,0.983
-RM,Roma,Lazio,41.9,12.5,4290,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.169,0,0.983
-FR,Frosinone,Lazio,41.64,13.35,477,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.089,0,0.983
-PG,Perugia,Umbria,43.11,12.39,644,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.919,1,0.983
-AN,Ancona,Marche,43.62,13.51,461,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.688,1,0.983
-AQ,L'Aquila,Abruzzo,42.35,13.4,296,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.34,1,0.983
-PE,Pescara,Abruzzo,42.46,14.21,314,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.383,0,0.983
-NA,Napoli,Campania,40.85,14.27,3000,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.066,0,0.983
-SA,Salerno,Campania,40.68,14.77,1071,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.077,0,0.983
-CE,Caserta,Campania,41.07,14.33,906,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.082,0,0.983
-BA,Bari,Puglia,41.12,16.87,1224,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.052,0,0.983
-LE,Lecce,Puglia,40.36,18.17,776,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.02,0,0.983
-FG,Foggia,Puglia,41.46,15.55,600,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.024,0,0.983
-PZ,Potenza,Basilicata,40.64,15.81,360,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.042,0,0.983
-CS,Cosenza,Calabria,39.3,16.25,670,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.005,0,0.983
-RC,Reggio Calabria,Calabria,38.11,15.66,525,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.001,0,0.983
-CZ,Catanzaro,Calabria,38.91,16.59,350,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.002,0,0.983
-PA,Palermo,Sicilia,38.12,13.36,1230,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.001,0,0.983
-CT,Catania,Sicilia,37.51,15.08,1080,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.001,0,0.983
-ME,Messina,Sicilia,38.19,15.55,597,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.001,0,0.983
-SR,Siracusa,Sicilia,37.07,15.29,397,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.0,0,0.983
-CA,Cagliari,Sardegna,39.22,9.12,416,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.009,0,0.983
-SS,Sassari,Sardegna,40.73,8.56,480,ixodes_ricinus,Lyme (Ixodes ricinus),2030,0.023,0,0.983
-TO,Torino,Piemonte,45.07,7.69,2200,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.977,1,0.983
-MI,Milano,Lombardia,45.46,9.19,3265,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.962,1,0.983
-BG,Bergamo,Lombardia,45.69,9.67,1110,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.958,1,0.983
-BS,Brescia,Lombardia,45.54,10.22,1265,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.939,1,0.983
-VE,Venezia,Veneto,45.44,12.33,837,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.937,1,0.983
-VR,Verona,Veneto,45.44,10.99,928,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.888,1,0.983
-PD,Padova,Veneto,45.41,11.88,939,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.873,1,0.983
-BO,Bologna,Emilia-Romagna,44.49,11.34,1014,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.819,1,0.983
-MO,Modena,Emilia-Romagna,44.65,10.92,707,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.876,1,0.983
-PR,Parma,Emilia-Romagna,44.8,10.33,458,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.856,1,0.983
-RA,Ravenna,Emilia-Romagna,44.42,12.2,388,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.565,1,0.983
-GE,Genova,Liguria,44.41,8.93,819,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.727,1,0.983
-TS,Trieste,Friuli-Venezia Giulia,45.65,13.78,232,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.9,1,0.983
-FI,Firenze,Toscana,43.77,11.25,985,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.31,1,0.983
-PI,Pisa,Toscana,43.72,10.4,416,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.268,0,0.983
-LI,Livorno,Toscana,43.55,10.31,326,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.33,0,0.983
-RM,Roma,Lazio,41.9,12.5,4290,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.083,0,0.983
-FR,Frosinone,Lazio,41.64,13.35,477,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.042,0,0.983
-PG,Perugia,Umbria,43.11,12.39,644,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.836,1,0.983
-AN,Ancona,Marche,43.62,13.51,461,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.497,1,0.983
-AQ,L'Aquila,Abruzzo,42.35,13.4,296,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.187,1,0.983
-PE,Pescara,Abruzzo,42.46,14.21,314,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.218,0,0.983
-NA,Napoli,Campania,40.85,14.27,3000,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.031,0,0.983
-SA,Salerno,Campania,40.68,14.77,1071,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.036,0,0.983
-CE,Caserta,Campania,41.07,14.33,906,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.038,0,0.983
-BA,Bari,Puglia,41.12,16.87,1224,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.024,0,0.983
-LE,Lecce,Puglia,40.36,18.17,776,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.009,0,0.983
-FG,Foggia,Puglia,41.46,15.55,600,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.011,0,0.983
-PZ,Potenza,Basilicata,40.64,15.81,360,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.019,0,0.983
-CS,Cosenza,Calabria,39.3,16.25,670,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.002,0,0.983
-RC,Reggio Calabria,Calabria,38.11,15.66,525,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.0,0,0.983
-CZ,Catanzaro,Calabria,38.91,16.59,350,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.001,0,0.983
-PA,Palermo,Sicilia,38.12,13.36,1230,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.0,0,0.983
-CT,Catania,Sicilia,37.51,15.08,1080,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.0,0,0.983
-ME,Messina,Sicilia,38.19,15.55,597,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.001,0,0.983
-SR,Siracusa,Sicilia,37.07,15.29,397,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.0,0,0.983
-CA,Cagliari,Sardegna,39.22,9.12,416,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.004,0,0.983
-SS,Sassari,Sardegna,40.73,8.56,480,ixodes_ricinus,Lyme (Ixodes ricinus),2050,0.011,0,0.983
+province_name,region,lat,lon,population_thousands,year,pathogen,pathogen_display,suitability_prob,currently_established,model_auc
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.13,0,0.897
+Trento,Trentino-Alto Adige,46.07,11.12,543,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.189,0,0.897
+Sondrio,Lombardy,46.17,9.87,180,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.2,0,0.897
+Aosta,Aosta Valley,45.74,7.32,124,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.235,0,0.897
+Cuneo,Piedmont,44.39,7.55,587,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.479,0,0.897
+Turin,Piedmont,45.07,7.69,2253,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.369,0,0.897
+Milan,Lombardy,45.46,9.19,3253,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.34,0,0.897
+Bergamo,Lombardy,45.69,9.67,1115,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.297,0,0.897
+Brescia,Lombardy,45.54,10.22,1265,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.264,0,0.897
+Verona,Veneto,45.44,10.99,926,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.271,0,0.897
+Venice,Veneto,45.44,12.32,853,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.275,0,0.897
+Padua,Veneto,45.41,11.88,938,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.288,0,0.897
+Treviso,Veneto,45.67,12.24,884,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.245,0,0.897
+Genoa,Liguria,44.41,8.93,822,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.443,0,0.897
+Bologna,Emilia-Romagna,44.49,11.34,1019,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.389,0,0.897
+Modena,Emilia-Romagna,44.64,10.93,706,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.389,0,0.897
+Parma,Emilia-Romagna,44.8,10.33,458,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.422,0,0.897
+Ravenna,Emilia-Romagna,44.42,12.2,388,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.455,0,0.897
+Florence,Tuscany,43.77,11.26,988,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.501,0,0.897
+Pisa,Tuscany,43.72,10.4,419,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.434,0,0.897
+Livorno,Tuscany,43.55,10.31,332,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.514,0,0.897
+Siena,Tuscany,43.32,11.33,264,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.53,0,0.897
+Perugia,Umbria,43.11,12.39,645,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.531,0,0.897
+Ancona,Marche,43.62,13.52,469,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.537,0,0.897
+L'Aquila,Abruzzo,42.36,13.4,297,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.613,0,0.897
+Rome,Lazio,41.9,12.5,4257,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.645,0,0.897
+Frosinone,Lazio,41.64,13.35,478,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.677,0,0.897
+Naples,Campania,40.85,14.27,3082,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.67,0,0.897
+Salerno,Campania,40.68,14.77,1076,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.677,0,0.897
+Bari,Apulia,41.13,16.87,1232,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.674,0,0.897
+Foggia,Apulia,41.46,15.55,605,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.626,0,0.897
+Lecce,Apulia,40.35,18.17,781,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.691,0,0.897
+Cosenza,Calabria,39.3,16.25,690,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.733,0,0.897
+Reggio Calabria,Calabria,38.11,15.65,530,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.737,0,0.897
+Palermo,Sicily,38.12,13.36,1216,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.762,0,0.897
+Catania,Sicily,37.51,15.09,1062,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.737,1,0.897
+Cagliari,Sardinia,39.22,9.11,421,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.761,0,0.897
+Sassari,Sardinia,40.73,8.56,484,present,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.705,0,0.897
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Trento,Trentino-Alto Adige,46.07,11.12,543,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Sondrio,Lombardy,46.17,9.87,180,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Aosta,Aosta Valley,45.74,7.32,124,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Cuneo,Piedmont,44.39,7.55,587,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.001,0,0.85
+Turin,Piedmont,45.07,7.69,2253,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Milan,Lombardy,45.46,9.19,3253,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Bergamo,Lombardy,45.69,9.67,1115,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Brescia,Lombardy,45.54,10.22,1265,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Verona,Veneto,45.44,10.99,926,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Venice,Veneto,45.44,12.32,853,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Padua,Veneto,45.41,11.88,938,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Treviso,Veneto,45.67,12.24,884,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Genoa,Liguria,44.41,8.93,822,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.001,0,0.85
+Bologna,Emilia-Romagna,44.49,11.34,1019,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.001,0,0.85
+Modena,Emilia-Romagna,44.64,10.93,706,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.001,0,0.85
+Parma,Emilia-Romagna,44.8,10.33,458,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Ravenna,Emilia-Romagna,44.42,12.2,388,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.001,0,0.85
+Florence,Tuscany,43.77,11.26,988,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.003,0,0.85
+Pisa,Tuscany,43.72,10.4,419,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.002,0,0.85
+Livorno,Tuscany,43.55,10.31,332,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.004,0,0.85
+Siena,Tuscany,43.32,11.33,264,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.007,0,0.85
+Perugia,Umbria,43.11,12.39,645,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.009,0,0.85
+Ancona,Marche,43.62,13.52,469,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.005,0,0.85
+L'Aquila,Abruzzo,42.36,13.4,297,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.04,0,0.85
+Rome,Lazio,41.9,12.5,4257,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.078,0,0.85
+Frosinone,Lazio,41.64,13.35,478,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.115,0,0.85
+Naples,Campania,40.85,14.27,3082,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.232,0,0.85
+Salerno,Campania,40.68,14.77,1076,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.257,0,0.85
+Bari,Apulia,41.13,16.87,1232,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.181,0,0.85
+Foggia,Apulia,41.46,15.55,605,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.12,0,0.85
+Lecce,Apulia,40.35,18.17,781,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.314,0,0.85
+Cosenza,Calabria,39.3,16.25,690,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.469,1,0.85
+Reggio Calabria,Calabria,38.11,15.65,530,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.507,1,0.85
+Palermo,Sicily,38.12,13.36,1216,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.545,1,0.85
+Catania,Sicily,37.51,15.09,1062,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.526,1,0.85
+Cagliari,Sardinia,39.22,9.11,421,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.497,1,0.85
+Sassari,Sardinia,40.73,8.56,484,present,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.272,0,0.85
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.423,0,0.85
+Trento,Trentino-Alto Adige,46.07,11.12,543,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.487,0,0.85
+Sondrio,Lombardy,46.17,9.87,180,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.494,0,0.85
+Aosta,Aosta Valley,45.74,7.32,124,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.497,0,0.85
+Cuneo,Piedmont,44.39,7.55,587,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.669,0,0.85
+Turin,Piedmont,45.07,7.69,2253,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.606,0,0.85
+Milan,Lombardy,45.46,9.19,3253,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.612,0,0.85
+Bergamo,Lombardy,45.69,9.67,1115,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.567,0,0.85
+Brescia,Lombardy,45.54,10.22,1265,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.52,0,0.85
+Verona,Veneto,45.44,10.99,926,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.549,0,0.85
+Venice,Veneto,45.44,12.32,853,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.531,0,0.85
+Padua,Veneto,45.41,11.88,938,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.547,0,0.85
+Treviso,Veneto,45.67,12.24,884,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.502,0,0.85
+Genoa,Liguria,44.41,8.93,822,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.637,0,0.85
+Bologna,Emilia-Romagna,44.49,11.34,1019,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.6,0,0.85
+Modena,Emilia-Romagna,44.64,10.93,706,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.588,0,0.85
+Parma,Emilia-Romagna,44.8,10.33,458,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.653,0,0.85
+Ravenna,Emilia-Romagna,44.42,12.2,388,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.655,0,0.85
+Florence,Tuscany,43.77,11.26,988,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.684,0,0.85
+Pisa,Tuscany,43.72,10.4,419,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.63,0,0.85
+Livorno,Tuscany,43.55,10.31,332,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.701,0,0.85
+Siena,Tuscany,43.32,11.33,264,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.704,0,0.85
+Perugia,Umbria,43.11,12.39,645,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.712,0,0.85
+Ancona,Marche,43.62,13.52,469,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.711,0,0.85
+L'Aquila,Abruzzo,42.36,13.4,297,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.774,0,0.85
+Rome,Lazio,41.9,12.5,4257,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.802,0,0.85
+Frosinone,Lazio,41.64,13.35,478,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.827,0,0.85
+Naples,Campania,40.85,14.27,3082,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.822,0,0.85
+Salerno,Campania,40.68,14.77,1076,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.828,0,0.85
+Bari,Apulia,41.13,16.87,1232,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.827,0,0.85
+Foggia,Apulia,41.46,15.55,605,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.787,0,0.85
+Lecce,Apulia,40.35,18.17,781,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.839,0,0.85
+Cosenza,Calabria,39.3,16.25,690,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.864,0,0.85
+Reggio Calabria,Calabria,38.11,15.65,530,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.861,0,0.85
+Palermo,Sicily,38.12,13.36,1216,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.873,0,0.85
+Catania,Sicily,37.51,15.09,1062,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.849,0,0.85
+Cagliari,Sardinia,39.22,9.11,421,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.885,0,0.85
+Sassari,Sardinia,40.73,8.56,484,present,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.848,0,0.85
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.78,0,0.85
+Trento,Trentino-Alto Adige,46.07,11.12,543,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.83,0,0.85
+Sondrio,Lombardy,46.17,9.87,180,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.844,0,0.85
+Aosta,Aosta Valley,45.74,7.32,124,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.824,0,0.85
+Cuneo,Piedmont,44.39,7.55,587,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.869,0,0.85
+Turin,Piedmont,45.07,7.69,2253,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.841,0,0.85
+Milan,Lombardy,45.46,9.19,3253,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.83,0,0.85
+Bergamo,Lombardy,45.69,9.67,1115,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.837,0,0.85
+Brescia,Lombardy,45.54,10.22,1265,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.811,0,0.85
+Verona,Veneto,45.44,10.99,926,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.832,0,0.85
+Venice,Veneto,45.44,12.32,853,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.843,0,0.85
+Padua,Veneto,45.41,11.88,938,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.865,0,0.85
+Treviso,Veneto,45.67,12.24,884,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.831,0,0.85
+Genoa,Liguria,44.41,8.93,822,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.854,0,0.85
+Bologna,Emilia-Romagna,44.49,11.34,1019,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.807,0,0.85
+Modena,Emilia-Romagna,44.64,10.93,706,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.818,0,0.85
+Parma,Emilia-Romagna,44.8,10.33,458,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.864,0,0.85
+Ravenna,Emilia-Romagna,44.42,12.2,388,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.853,0,0.85
+Florence,Tuscany,43.77,11.26,988,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.803,0,0.85
+Pisa,Tuscany,43.72,10.4,419,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.832,0,0.85
+Livorno,Tuscany,43.55,10.31,332,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.864,0,0.85
+Siena,Tuscany,43.32,11.33,264,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.857,0,0.85
+Perugia,Umbria,43.11,12.39,645,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.847,0,0.85
+Ancona,Marche,43.62,13.52,469,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.859,0,0.85
+L'Aquila,Abruzzo,42.36,13.4,297,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.838,0,0.85
+Rome,Lazio,41.9,12.5,4257,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.802,0,0.85
+Frosinone,Lazio,41.64,13.35,478,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.854,0,0.85
+Naples,Campania,40.85,14.27,3082,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.767,0,0.85
+Salerno,Campania,40.68,14.77,1076,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.688,0,0.85
+Bari,Apulia,41.13,16.87,1232,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.769,0,0.85
+Foggia,Apulia,41.46,15.55,605,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.747,0,0.85
+Lecce,Apulia,40.35,18.17,781,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.662,0,0.85
+Cosenza,Calabria,39.3,16.25,690,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.612,1,0.85
+Reggio Calabria,Calabria,38.11,15.65,530,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.557,1,0.85
+Palermo,Sicily,38.12,13.36,1216,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.542,1,0.85
+Catania,Sicily,37.51,15.09,1062,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.483,1,0.85
+Cagliari,Sardinia,39.22,9.11,421,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.665,1,0.85
+Sassari,Sardinia,40.73,8.56,484,present,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.821,0,0.85
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.627,1,0.85
+Trento,Trentino-Alto Adige,46.07,11.12,543,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.682,1,0.85
+Sondrio,Lombardy,46.17,9.87,180,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.684,1,0.85
+Aosta,Aosta Valley,45.74,7.32,124,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.673,1,0.85
+Cuneo,Piedmont,44.39,7.55,587,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.798,1,0.85
+Turin,Piedmont,45.07,7.69,2253,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.753,1,0.85
+Milan,Lombardy,45.46,9.19,3253,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.763,1,0.85
+Bergamo,Lombardy,45.69,9.67,1115,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.729,1,0.85
+Brescia,Lombardy,45.54,10.22,1265,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.686,1,0.85
+Verona,Veneto,45.44,10.99,926,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.722,1,0.85
+Venice,Veneto,45.44,12.32,853,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.702,1,0.85
+Padua,Veneto,45.41,11.88,938,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.72,1,0.85
+Treviso,Veneto,45.67,12.24,884,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.676,1,0.85
+Genoa,Liguria,44.41,8.93,822,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.771,1,0.85
+Bologna,Emilia-Romagna,44.49,11.34,1019,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.736,1,0.85
+Modena,Emilia-Romagna,44.64,10.93,706,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.726,1,0.85
+Parma,Emilia-Romagna,44.8,10.33,458,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.793,1,0.85
+Ravenna,Emilia-Romagna,44.42,12.2,388,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.786,1,0.85
+Florence,Tuscany,43.77,11.26,988,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.792,1,0.85
+Pisa,Tuscany,43.72,10.4,419,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.762,1,0.85
+Livorno,Tuscany,43.55,10.31,332,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.82,1,0.85
+Siena,Tuscany,43.32,11.33,264,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.819,1,0.85
+Perugia,Umbria,43.11,12.39,645,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.824,1,0.85
+Ancona,Marche,43.62,13.52,469,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.824,1,0.85
+L'Aquila,Abruzzo,42.36,13.4,297,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.861,1,0.85
+Rome,Lazio,41.9,12.5,4257,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.87,1,0.85
+Frosinone,Lazio,41.64,13.35,478,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.9,1,0.85
+Naples,Campania,40.85,14.27,3082,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.871,1,0.85
+Salerno,Campania,40.68,14.77,1076,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.849,1,0.85
+Bari,Apulia,41.13,16.87,1232,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.875,1,0.85
+Foggia,Apulia,41.46,15.55,605,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.844,1,0.85
+Lecce,Apulia,40.35,18.17,781,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.845,1,0.85
+Cosenza,Calabria,39.3,16.25,690,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.837,1,0.85
+Reggio Calabria,Calabria,38.11,15.65,530,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.81,1,0.85
+Palermo,Sicily,38.12,13.36,1216,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.807,1,0.85
+Catania,Sicily,37.51,15.09,1062,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.765,1,0.85
+Cagliari,Sardinia,39.22,9.11,421,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.869,1,0.85
+Sassari,Sardinia,40.73,8.56,484,present,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.904,1,0.85
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.006,0,0.85
+Trento,Trentino-Alto Adige,46.07,11.12,543,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.013,0,0.85
+Sondrio,Lombardy,46.17,9.87,180,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.012,0,0.85
+Aosta,Aosta Valley,45.74,7.32,124,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.022,0,0.85
+Cuneo,Piedmont,44.39,7.55,587,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.183,0,0.85
+Turin,Piedmont,45.07,7.69,2253,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.071,0,0.85
+Milan,Lombardy,45.46,9.19,3253,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.043,0,0.85
+Bergamo,Lombardy,45.69,9.67,1115,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.029,0,0.85
+Brescia,Lombardy,45.54,10.22,1265,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.03,0,0.85
+Verona,Veneto,45.44,10.99,926,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.035,0,0.85
+Venice,Veneto,45.44,12.32,853,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.035,0,0.85
+Padua,Veneto,45.41,11.88,938,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.038,0,0.85
+Treviso,Veneto,45.67,12.24,884,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.024,0,0.85
+Genoa,Liguria,44.41,8.93,822,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.167,0,0.85
+Bologna,Emilia-Romagna,44.49,11.34,1019,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.138,0,0.85
+Modena,Emilia-Romagna,44.64,10.93,706,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.118,0,0.85
+Parma,Emilia-Romagna,44.8,10.33,458,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.108,0,0.85
+Ravenna,Emilia-Romagna,44.42,12.2,388,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.171,0,0.85
+Florence,Tuscany,43.77,11.26,988,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.313,0,0.85
+Pisa,Tuscany,43.72,10.4,419,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.276,0,0.85
+Livorno,Tuscany,43.55,10.31,332,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.356,0,0.85
+Siena,Tuscany,43.32,11.33,264,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.406,0,0.85
+Perugia,Umbria,43.11,12.39,645,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.439,0,0.85
+Ancona,Marche,43.62,13.52,469,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.36,0,0.85
+L'Aquila,Abruzzo,42.36,13.4,297,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.591,0,0.85
+Rome,Lazio,41.9,12.5,4257,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.654,0,0.85
+Frosinone,Lazio,41.64,13.35,478,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.684,0,0.85
+Naples,Campania,40.85,14.27,3082,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.708,1,0.85
+Salerno,Campania,40.68,14.77,1076,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.736,1,0.85
+Bari,Apulia,41.13,16.87,1232,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.709,0,0.85
+Foggia,Apulia,41.46,15.55,605,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.658,0,0.85
+Lecce,Apulia,40.35,18.17,781,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.759,1,0.85
+Cosenza,Calabria,39.3,16.25,690,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.817,1,0.85
+Reggio Calabria,Calabria,38.11,15.65,530,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.836,1,0.85
+Palermo,Sicily,38.12,13.36,1216,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.864,1,0.85
+Catania,Sicily,37.51,15.09,1062,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.858,1,0.85
+Cagliari,Sardinia,39.22,9.11,421,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.829,1,0.85
+Sassari,Sardinia,40.73,8.56,484,present,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.732,1,0.85
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.045,0,0.85
+Trento,Trentino-Alto Adige,46.07,11.12,543,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.084,0,0.85
+Sondrio,Lombardy,46.17,9.87,180,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.082,0,0.85
+Aosta,Aosta Valley,45.74,7.32,124,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.134,0,0.85
+Cuneo,Piedmont,44.39,7.55,587,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.557,1,0.85
+Turin,Piedmont,45.07,7.69,2253,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.318,0,0.85
+Milan,Lombardy,45.46,9.19,3253,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.221,0,0.85
+Bergamo,Lombardy,45.69,9.67,1115,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.168,0,0.85
+Brescia,Lombardy,45.54,10.22,1265,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.174,0,0.85
+Verona,Veneto,45.44,10.99,926,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.185,0,0.85
+Venice,Veneto,45.44,12.32,853,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.193,0,0.85
+Padua,Veneto,45.41,11.88,938,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.203,0,0.85
+Treviso,Veneto,45.67,12.24,884,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.148,0,0.85
+Genoa,Liguria,44.41,8.93,822,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.526,1,0.85
+Bologna,Emilia-Romagna,44.49,11.34,1019,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.46,1,0.85
+Modena,Emilia-Romagna,44.64,10.93,706,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.437,1,0.85
+Parma,Emilia-Romagna,44.8,10.33,458,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.409,1,0.85
+Ravenna,Emilia-Romagna,44.42,12.2,388,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.529,1,0.85
+Florence,Tuscany,43.77,11.26,988,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.684,1,0.85
+Pisa,Tuscany,43.72,10.4,419,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.621,1,0.85
+Livorno,Tuscany,43.55,10.31,332,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.712,1,0.85
+Siena,Tuscany,43.32,11.33,264,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.754,1,0.85
+Perugia,Umbria,43.11,12.39,645,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.762,1,0.85
+Ancona,Marche,43.62,13.52,469,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.732,1,0.85
+L'Aquila,Abruzzo,42.36,13.4,297,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.865,1,0.85
+Rome,Lazio,41.9,12.5,4257,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.892,1,0.85
+Frosinone,Lazio,41.64,13.35,478,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.915,1,0.85
+Naples,Campania,40.85,14.27,3082,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.912,1,0.85
+Salerno,Campania,40.68,14.77,1076,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.906,1,0.85
+Bari,Apulia,41.13,16.87,1232,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.91,1,0.85
+Foggia,Apulia,41.46,15.55,605,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.882,1,0.85
+Lecce,Apulia,40.35,18.17,781,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.909,1,0.85
+Cosenza,Calabria,39.3,16.25,690,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.915,1,0.85
+Reggio Calabria,Calabria,38.11,15.65,530,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.898,1,0.85
+Palermo,Sicily,38.12,13.36,1216,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.894,1,0.85
+Catania,Sicily,37.51,15.09,1062,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.867,1,0.85
+Cagliari,Sardinia,39.22,9.11,421,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.932,1,0.85
+Sassari,Sardinia,40.73,8.56,484,present,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.932,1,0.85
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.199,0,0.897
+Trento,Trentino-Alto Adige,46.07,11.12,543,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.311,0,0.897
+Sondrio,Lombardy,46.17,9.87,180,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.272,0,0.897
+Aosta,Aosta Valley,45.74,7.32,124,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.35,0,0.897
+Cuneo,Piedmont,44.39,7.55,587,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.505,0,0.897
+Turin,Piedmont,45.07,7.69,2253,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.495,0,0.897
+Milan,Lombardy,45.46,9.19,3253,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.438,0,0.897
+Bergamo,Lombardy,45.69,9.67,1115,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.368,0,0.897
+Brescia,Lombardy,45.54,10.22,1265,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.465,0,0.897
+Verona,Veneto,45.44,10.99,926,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.459,0,0.897
+Venice,Veneto,45.44,12.32,853,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.383,0,0.897
+Padua,Veneto,45.41,11.88,938,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.422,0,0.897
+Treviso,Veneto,45.67,12.24,884,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.392,0,0.897
+Genoa,Liguria,44.41,8.93,822,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.567,0,0.897
+Bologna,Emilia-Romagna,44.49,11.34,1019,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.552,0,0.897
+Modena,Emilia-Romagna,44.64,10.93,706,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.502,0,0.897
+Parma,Emilia-Romagna,44.8,10.33,458,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.571,0,0.897
+Ravenna,Emilia-Romagna,44.42,12.2,388,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.546,0,0.897
+Florence,Tuscany,43.77,11.26,988,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.608,0,0.897
+Pisa,Tuscany,43.72,10.4,419,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.625,0,0.897
+Livorno,Tuscany,43.55,10.31,332,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.617,0,0.897
+Siena,Tuscany,43.32,11.33,264,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.609,0,0.897
+Perugia,Umbria,43.11,12.39,645,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.64,0,0.897
+Ancona,Marche,43.62,13.52,469,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.619,0,0.897
+L'Aquila,Abruzzo,42.36,13.4,297,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.724,0,0.897
+Rome,Lazio,41.9,12.5,4257,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.702,0,0.897
+Frosinone,Lazio,41.64,13.35,478,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.708,0,0.897
+Naples,Campania,40.85,14.27,3082,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.762,0,0.897
+Salerno,Campania,40.68,14.77,1076,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.726,0,0.897
+Bari,Apulia,41.13,16.87,1232,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.704,0,0.897
+Foggia,Apulia,41.46,15.55,605,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.713,0,0.897
+Lecce,Apulia,40.35,18.17,781,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.781,0,0.897
+Cosenza,Calabria,39.3,16.25,690,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.822,0,0.897
+Reggio Calabria,Calabria,38.11,15.65,530,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.765,0,0.897
+Palermo,Sicily,38.12,13.36,1216,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.77,0,0.897
+Catania,Sicily,37.51,15.09,1062,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.759,0,0.897
+Cagliari,Sardinia,39.22,9.11,421,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.762,0,0.897
+Sassari,Sardinia,40.73,8.56,484,2030,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.69,0,0.897
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Trento,Trentino-Alto Adige,46.07,11.12,543,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Sondrio,Lombardy,46.17,9.87,180,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Aosta,Aosta Valley,45.74,7.32,124,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Cuneo,Piedmont,44.39,7.55,587,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.002,0,0.85
+Turin,Piedmont,45.07,7.69,2253,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.001,0,0.85
+Milan,Lombardy,45.46,9.19,3253,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Bergamo,Lombardy,45.69,9.67,1115,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Brescia,Lombardy,45.54,10.22,1265,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Verona,Veneto,45.44,10.99,926,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Venice,Veneto,45.44,12.32,853,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Padua,Veneto,45.41,11.88,938,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Treviso,Veneto,45.67,12.24,884,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Genoa,Liguria,44.41,8.93,822,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.002,0,0.85
+Bologna,Emilia-Romagna,44.49,11.34,1019,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.002,0,0.85
+Modena,Emilia-Romagna,44.64,10.93,706,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.001,0,0.85
+Parma,Emilia-Romagna,44.8,10.33,458,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.001,0,0.85
+Ravenna,Emilia-Romagna,44.42,12.2,388,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.002,0,0.85
+Florence,Tuscany,43.77,11.26,988,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.005,0,0.85
+Pisa,Tuscany,43.72,10.4,419,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.007,0,0.85
+Livorno,Tuscany,43.55,10.31,332,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.008,0,0.85
+Siena,Tuscany,43.32,11.33,264,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.011,0,0.85
+Perugia,Umbria,43.11,12.39,645,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.017,0,0.85
+Ancona,Marche,43.62,13.52,469,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.007,0,0.85
+L'Aquila,Abruzzo,42.36,13.4,297,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.057,0,0.85
+Rome,Lazio,41.9,12.5,4257,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.096,0,0.85
+Frosinone,Lazio,41.64,13.35,478,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.132,0,0.85
+Naples,Campania,40.85,14.27,3082,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.299,0,0.85
+Salerno,Campania,40.68,14.77,1076,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.305,0,0.85
+Bari,Apulia,41.13,16.87,1232,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.209,0,0.85
+Foggia,Apulia,41.46,15.55,605,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.16,0,0.85
+Lecce,Apulia,40.35,18.17,781,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.406,0,0.85
+Cosenza,Calabria,39.3,16.25,690,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.576,0,0.85
+Reggio Calabria,Calabria,38.11,15.65,530,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.559,0,0.85
+Palermo,Sicily,38.12,13.36,1216,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.573,0,0.85
+Catania,Sicily,37.51,15.09,1062,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.573,0,0.85
+Cagliari,Sardinia,39.22,9.11,421,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.518,0,0.85
+Sassari,Sardinia,40.73,8.56,484,2030,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.274,0,0.85
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.514,0,0.85
+Trento,Trentino-Alto Adige,46.07,11.12,543,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.603,0,0.85
+Sondrio,Lombardy,46.17,9.87,180,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.564,0,0.85
+Aosta,Aosta Valley,45.74,7.32,124,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.614,0,0.85
+Cuneo,Piedmont,44.39,7.55,587,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.688,0,0.85
+Turin,Piedmont,45.07,7.69,2253,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.707,0,0.85
+Milan,Lombardy,45.46,9.19,3253,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.679,0,0.85
+Bergamo,Lombardy,45.69,9.67,1115,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.617,0,0.85
+Brescia,Lombardy,45.54,10.22,1265,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.713,0,0.85
+Verona,Veneto,45.44,10.99,926,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.7,0,0.85
+Venice,Veneto,45.44,12.32,853,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.623,0,0.85
+Padua,Veneto,45.41,11.88,938,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.653,0,0.85
+Treviso,Veneto,45.67,12.24,884,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.648,0,0.85
+Genoa,Liguria,44.41,8.93,822,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.747,0,0.85
+Bologna,Emilia-Romagna,44.49,11.34,1019,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.733,0,0.85
+Modena,Emilia-Romagna,44.64,10.93,706,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.692,0,0.85
+Parma,Emilia-Romagna,44.8,10.33,458,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.764,0,0.85
+Ravenna,Emilia-Romagna,44.42,12.2,388,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.727,0,0.85
+Florence,Tuscany,43.77,11.26,988,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.775,0,0.85
+Pisa,Tuscany,43.72,10.4,419,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.785,0,0.85
+Livorno,Tuscany,43.55,10.31,332,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.78,0,0.85
+Siena,Tuscany,43.32,11.33,264,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.77,0,0.85
+Perugia,Umbria,43.11,12.39,645,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.797,0,0.85
+Ancona,Marche,43.62,13.52,469,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.783,0,0.85
+L'Aquila,Abruzzo,42.36,13.4,297,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.862,0,0.85
+Rome,Lazio,41.9,12.5,4257,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.846,0,0.85
+Frosinone,Lazio,41.64,13.35,478,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.85,0,0.85
+Naples,Campania,40.85,14.27,3082,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.886,0,0.85
+Salerno,Campania,40.68,14.77,1076,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.863,0,0.85
+Bari,Apulia,41.13,16.87,1232,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.847,0,0.85
+Foggia,Apulia,41.46,15.55,605,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.853,0,0.85
+Lecce,Apulia,40.35,18.17,781,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.899,0,0.85
+Cosenza,Calabria,39.3,16.25,690,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.913,0,0.85
+Reggio Calabria,Calabria,38.11,15.65,530,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.864,0,0.85
+Palermo,Sicily,38.12,13.36,1216,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.861,0,0.85
+Catania,Sicily,37.51,15.09,1062,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.844,0,0.85
+Cagliari,Sardinia,39.22,9.11,421,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.871,0,0.85
+Sassari,Sardinia,40.73,8.56,484,2030,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.833,0,0.85
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.828,0,0.85
+Trento,Trentino-Alto Adige,46.07,11.12,543,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.878,0,0.85
+Sondrio,Lombardy,46.17,9.87,180,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.875,0,0.85
+Aosta,Aosta Valley,45.74,7.32,124,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.853,0,0.85
+Cuneo,Piedmont,44.39,7.55,587,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.843,0,0.85
+Turin,Piedmont,45.07,7.69,2253,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.869,0,0.85
+Milan,Lombardy,45.46,9.19,3253,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.895,0,0.85
+Bergamo,Lombardy,45.69,9.67,1115,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.875,0,0.85
+Brescia,Lombardy,45.54,10.22,1265,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.9,0,0.85
+Verona,Veneto,45.44,10.99,926,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.896,0,0.85
+Venice,Veneto,45.44,12.32,853,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.865,0,0.85
+Padua,Veneto,45.41,11.88,938,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.814,0,0.85
+Treviso,Veneto,45.67,12.24,884,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.864,0,0.85
+Genoa,Liguria,44.41,8.93,822,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.839,0,0.85
+Bologna,Emilia-Romagna,44.49,11.34,1019,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.868,0,0.85
+Modena,Emilia-Romagna,44.64,10.93,706,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.834,0,0.85
+Parma,Emilia-Romagna,44.8,10.33,458,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.873,0,0.85
+Ravenna,Emilia-Romagna,44.42,12.2,388,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.836,0,0.85
+Florence,Tuscany,43.77,11.26,988,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.876,0,0.85
+Pisa,Tuscany,43.72,10.4,419,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.914,0,0.85
+Livorno,Tuscany,43.55,10.31,332,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.836,0,0.85
+Siena,Tuscany,43.32,11.33,264,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.873,0,0.85
+Perugia,Umbria,43.11,12.39,645,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.779,0,0.85
+Ancona,Marche,43.62,13.52,469,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.8,0,0.85
+L'Aquila,Abruzzo,42.36,13.4,297,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.793,0,0.85
+Rome,Lazio,41.9,12.5,4257,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.755,0,0.85
+Frosinone,Lazio,41.64,13.35,478,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.69,0,0.85
+Naples,Campania,40.85,14.27,3082,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.678,0,0.85
+Salerno,Campania,40.68,14.77,1076,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.713,0,0.85
+Bari,Apulia,41.13,16.87,1232,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.727,0,0.85
+Foggia,Apulia,41.46,15.55,605,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.66,0,0.85
+Lecce,Apulia,40.35,18.17,781,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.69,0,0.85
+Cosenza,Calabria,39.3,16.25,690,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.615,0,0.85
+Reggio Calabria,Calabria,38.11,15.65,530,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.49,0,0.85
+Palermo,Sicily,38.12,13.36,1216,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.47,0,0.85
+Catania,Sicily,37.51,15.09,1062,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.432,0,0.85
+Cagliari,Sardinia,39.22,9.11,421,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.532,0,0.85
+Sassari,Sardinia,40.73,8.56,484,2030,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.58,0,0.85
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.705,0,0.85
+Trento,Trentino-Alto Adige,46.07,11.12,543,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.768,0,0.85
+Sondrio,Lombardy,46.17,9.87,180,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.739,0,0.85
+Aosta,Aosta Valley,45.74,7.32,124,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.765,0,0.85
+Cuneo,Piedmont,44.39,7.55,587,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.804,0,0.85
+Turin,Piedmont,45.07,7.69,2253,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.828,0,0.85
+Milan,Lombardy,45.46,9.19,3253,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.817,0,0.85
+Bergamo,Lombardy,45.69,9.67,1115,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.768,0,0.85
+Brescia,Lombardy,45.54,10.22,1265,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.845,0,0.85
+Verona,Veneto,45.44,10.99,926,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.833,0,0.85
+Venice,Veneto,45.44,12.32,853,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.769,0,0.85
+Padua,Veneto,45.41,11.88,938,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.778,0,0.85
+Treviso,Veneto,45.67,12.24,884,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.791,0,0.85
+Genoa,Liguria,44.41,8.93,822,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.845,0,0.85
+Bologna,Emilia-Romagna,44.49,11.34,1019,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.843,0,0.85
+Modena,Emilia-Romagna,44.64,10.93,706,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.805,0,0.85
+Parma,Emilia-Romagna,44.8,10.33,458,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.867,0,0.85
+Ravenna,Emilia-Romagna,44.42,12.2,388,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.83,0,0.85
+Florence,Tuscany,43.77,11.26,988,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.873,0,0.85
+Pisa,Tuscany,43.72,10.4,419,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.888,0,0.85
+Livorno,Tuscany,43.55,10.31,332,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.865,0,0.85
+Siena,Tuscany,43.32,11.33,264,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.867,0,0.85
+Perugia,Umbria,43.11,12.39,645,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.859,0,0.85
+Ancona,Marche,43.62,13.52,469,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.857,0,0.85
+L'Aquila,Abruzzo,42.36,13.4,297,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.903,0,0.85
+Rome,Lazio,41.9,12.5,4257,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.881,0,0.85
+Frosinone,Lazio,41.64,13.35,478,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.861,0,0.85
+Naples,Campania,40.85,14.27,3082,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.875,0,0.85
+Salerno,Campania,40.68,14.77,1076,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.876,0,0.85
+Bari,Apulia,41.13,16.87,1232,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.873,0,0.85
+Foggia,Apulia,41.46,15.55,605,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.851,0,0.85
+Lecce,Apulia,40.35,18.17,781,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.886,0,0.85
+Cosenza,Calabria,39.3,16.25,690,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.858,0,0.85
+Reggio Calabria,Calabria,38.11,15.65,530,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.774,0,0.85
+Palermo,Sicily,38.12,13.36,1216,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.761,0,0.85
+Catania,Sicily,37.51,15.09,1062,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.731,0,0.85
+Cagliari,Sardinia,39.22,9.11,421,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.801,0,0.85
+Sassari,Sardinia,40.73,8.56,484,2030,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.808,0,0.85
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.009,0,0.85
+Trento,Trentino-Alto Adige,46.07,11.12,543,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.021,0,0.85
+Sondrio,Lombardy,46.17,9.87,180,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.017,0,0.85
+Aosta,Aosta Valley,45.74,7.32,124,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.033,0,0.85
+Cuneo,Piedmont,44.39,7.55,587,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.195,0,0.85
+Turin,Piedmont,45.07,7.69,2253,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.095,0,0.85
+Milan,Lombardy,45.46,9.19,3253,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.054,0,0.85
+Bergamo,Lombardy,45.69,9.67,1115,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.036,0,0.85
+Brescia,Lombardy,45.54,10.22,1265,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.053,0,0.85
+Verona,Veneto,45.44,10.99,926,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.058,0,0.85
+Venice,Veneto,45.44,12.32,853,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.049,0,0.85
+Padua,Veneto,45.41,11.88,938,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.057,0,0.85
+Treviso,Veneto,45.67,12.24,884,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.039,0,0.85
+Genoa,Liguria,44.41,8.93,822,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.217,0,0.85
+Bologna,Emilia-Romagna,44.49,11.34,1019,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.194,0,0.85
+Modena,Emilia-Romagna,44.64,10.93,706,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.154,0,0.85
+Parma,Emilia-Romagna,44.8,10.33,458,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.147,0,0.85
+Ravenna,Emilia-Romagna,44.42,12.2,388,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.207,0,0.85
+Florence,Tuscany,43.77,11.26,988,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.373,0,0.85
+Pisa,Tuscany,43.72,10.4,419,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.391,0,0.85
+Livorno,Tuscany,43.55,10.31,332,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.432,0,0.85
+Siena,Tuscany,43.32,11.33,264,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.466,0,0.85
+Perugia,Umbria,43.11,12.39,645,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.542,0,0.85
+Ancona,Marche,43.62,13.52,469,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.423,0,0.85
+L'Aquila,Abruzzo,42.36,13.4,297,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.704,0,0.85
+Rome,Lazio,41.9,12.5,4257,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.72,0,0.85
+Frosinone,Lazio,41.64,13.35,478,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.751,0,0.85
+Naples,Campania,40.85,14.27,3082,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.82,0,0.85
+Salerno,Campania,40.68,14.77,1076,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.779,0,0.85
+Bari,Apulia,41.13,16.87,1232,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.748,0,0.85
+Foggia,Apulia,41.46,15.55,605,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.768,0,0.85
+Lecce,Apulia,40.35,18.17,781,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.839,0,0.85
+Cosenza,Calabria,39.3,16.25,690,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.894,0,0.85
+Reggio Calabria,Calabria,38.11,15.65,530,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.879,0,0.85
+Palermo,Sicily,38.12,13.36,1216,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.888,0,0.85
+Catania,Sicily,37.51,15.09,1062,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.887,0,0.85
+Cagliari,Sardinia,39.22,9.11,421,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.865,0,0.85
+Sassari,Sardinia,40.73,8.56,484,2030,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.779,0,0.85
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.065,0,0.85
+Trento,Trentino-Alto Adige,46.07,11.12,543,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.128,0,0.85
+Sondrio,Lombardy,46.17,9.87,180,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.107,0,0.85
+Aosta,Aosta Valley,45.74,7.32,124,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.185,0,0.85
+Cuneo,Piedmont,44.39,7.55,587,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.582,0,0.85
+Turin,Piedmont,45.07,7.69,2253,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.396,0,0.85
+Milan,Lombardy,45.46,9.19,3253,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.272,0,0.85
+Bergamo,Lombardy,45.69,9.67,1115,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.202,0,0.85
+Brescia,Lombardy,45.54,10.22,1265,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.264,0,0.85
+Verona,Veneto,45.44,10.99,926,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.285,0,0.85
+Venice,Veneto,45.44,12.32,853,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.253,0,0.85
+Padua,Veneto,45.41,11.88,938,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.281,0,0.85
+Treviso,Veneto,45.67,12.24,884,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.213,0,0.85
+Genoa,Liguria,44.41,8.93,822,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.616,0,0.85
+Bologna,Emilia-Romagna,44.49,11.34,1019,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.587,0,0.85
+Modena,Emilia-Romagna,44.64,10.93,706,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.52,0,0.85
+Parma,Emilia-Romagna,44.8,10.33,458,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.509,0,0.85
+Ravenna,Emilia-Romagna,44.42,12.2,388,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.602,0,0.85
+Florence,Tuscany,43.77,11.26,988,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.763,0,0.85
+Pisa,Tuscany,43.72,10.4,419,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.785,0,0.85
+Livorno,Tuscany,43.55,10.31,332,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.8,0,0.85
+Siena,Tuscany,43.32,11.33,264,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.819,0,0.85
+Perugia,Umbria,43.11,12.39,645,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.853,0,0.85
+Ancona,Marche,43.62,13.52,469,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.792,0,0.85
+L'Aquila,Abruzzo,42.36,13.4,297,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.925,0,0.85
+Rome,Lazio,41.9,12.5,4257,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.921,0,0.85
+Frosinone,Lazio,41.64,13.35,478,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.918,0,0.85
+Naples,Campania,40.85,14.27,3082,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.935,0,0.85
+Salerno,Campania,40.68,14.77,1076,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.932,0,0.85
+Bari,Apulia,41.13,16.87,1232,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.924,0,0.85
+Foggia,Apulia,41.46,15.55,605,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.916,0,0.85
+Lecce,Apulia,40.35,18.17,781,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.941,0,0.85
+Cosenza,Calabria,39.3,16.25,690,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.921,0,0.85
+Reggio Calabria,Calabria,38.11,15.65,530,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.869,0,0.85
+Palermo,Sicily,38.12,13.36,1216,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.855,0,0.85
+Catania,Sicily,37.51,15.09,1062,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.831,0,0.85
+Cagliari,Sardinia,39.22,9.11,421,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.89,0,0.85
+Sassari,Sardinia,40.73,8.56,484,2030,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.895,0,0.85
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.253,0,0.897
+Trento,Trentino-Alto Adige,46.07,11.12,543,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.301,0,0.897
+Sondrio,Lombardy,46.17,9.87,180,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.337,0,0.897
+Aosta,Aosta Valley,45.74,7.32,124,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.428,0,0.897
+Cuneo,Piedmont,44.39,7.55,587,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.614,0,0.897
+Turin,Piedmont,45.07,7.69,2253,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.514,0,0.897
+Milan,Lombardy,45.46,9.19,3253,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.498,0,0.897
+Bergamo,Lombardy,45.69,9.67,1115,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.46,0,0.897
+Brescia,Lombardy,45.54,10.22,1265,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.463,0,0.897
+Verona,Veneto,45.44,10.99,926,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.479,0,0.897
+Venice,Veneto,45.44,12.32,853,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.465,0,0.897
+Padua,Veneto,45.41,11.88,938,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.467,0,0.897
+Treviso,Veneto,45.67,12.24,884,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.394,0,0.897
+Genoa,Liguria,44.41,8.93,822,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.551,0,0.897
+Bologna,Emilia-Romagna,44.49,11.34,1019,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.579,0,0.897
+Modena,Emilia-Romagna,44.64,10.93,706,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.571,0,0.897
+Parma,Emilia-Romagna,44.8,10.33,458,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.604,0,0.897
+Ravenna,Emilia-Romagna,44.42,12.2,388,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.612,0,0.897
+Florence,Tuscany,43.77,11.26,988,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.634,0,0.897
+Pisa,Tuscany,43.72,10.4,419,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.626,0,0.897
+Livorno,Tuscany,43.55,10.31,332,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.701,0,0.897
+Siena,Tuscany,43.32,11.33,264,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.678,0,0.897
+Perugia,Umbria,43.11,12.39,645,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.724,0,0.897
+Ancona,Marche,43.62,13.52,469,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.696,0,0.897
+L'Aquila,Abruzzo,42.36,13.4,297,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.737,0,0.897
+Rome,Lazio,41.9,12.5,4257,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.759,0,0.897
+Frosinone,Lazio,41.64,13.35,478,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.714,0,0.897
+Naples,Campania,40.85,14.27,3082,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.724,0,0.897
+Salerno,Campania,40.68,14.77,1076,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.794,0,0.897
+Bari,Apulia,41.13,16.87,1232,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.781,0,0.897
+Foggia,Apulia,41.46,15.55,605,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.785,0,0.897
+Lecce,Apulia,40.35,18.17,781,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.762,0,0.897
+Cosenza,Calabria,39.3,16.25,690,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.717,0,0.897
+Reggio Calabria,Calabria,38.11,15.65,530,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.824,0,0.897
+Palermo,Sicily,38.12,13.36,1216,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.748,0,0.897
+Catania,Sicily,37.51,15.09,1062,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.706,0,0.897
+Cagliari,Sardinia,39.22,9.11,421,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.805,0,0.897
+Sassari,Sardinia,40.73,8.56,484,2050,aedes_albopictus,"Dengue, chikungunya, Zika (Aedes albopictus)",0.792,0,0.897
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Trento,Trentino-Alto Adige,46.07,11.12,543,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Sondrio,Lombardy,46.17,9.87,180,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Aosta,Aosta Valley,45.74,7.32,124,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Cuneo,Piedmont,44.39,7.55,587,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.002,0,0.85
+Turin,Piedmont,45.07,7.69,2253,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.001,0,0.85
+Milan,Lombardy,45.46,9.19,3253,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Bergamo,Lombardy,45.69,9.67,1115,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Brescia,Lombardy,45.54,10.22,1265,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Verona,Veneto,45.44,10.99,926,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Venice,Veneto,45.44,12.32,853,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Padua,Veneto,45.41,11.88,938,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Treviso,Veneto,45.67,12.24,884,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.0,0,0.85
+Genoa,Liguria,44.41,8.93,822,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.002,0,0.85
+Bologna,Emilia-Romagna,44.49,11.34,1019,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.002,0,0.85
+Modena,Emilia-Romagna,44.64,10.93,706,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.002,0,0.85
+Parma,Emilia-Romagna,44.8,10.33,458,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.001,0,0.85
+Ravenna,Emilia-Romagna,44.42,12.2,388,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.002,0,0.85
+Florence,Tuscany,43.77,11.26,988,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.006,0,0.85
+Pisa,Tuscany,43.72,10.4,419,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.007,0,0.85
+Livorno,Tuscany,43.55,10.31,332,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.01,0,0.85
+Siena,Tuscany,43.32,11.33,264,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.013,0,0.85
+Perugia,Umbria,43.11,12.39,645,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.02,0,0.85
+Ancona,Marche,43.62,13.52,469,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.009,0,0.85
+L'Aquila,Abruzzo,42.36,13.4,297,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.059,0,0.85
+Rome,Lazio,41.9,12.5,4257,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.11,0,0.85
+Frosinone,Lazio,41.64,13.35,478,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.135,0,0.85
+Naples,Campania,40.85,14.27,3082,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.281,0,0.85
+Salerno,Campania,40.68,14.77,1076,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.359,0,0.85
+Bari,Apulia,41.13,16.87,1232,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.256,0,0.85
+Foggia,Apulia,41.46,15.55,605,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.188,0,0.85
+Lecce,Apulia,40.35,18.17,781,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.398,0,0.85
+Cosenza,Calabria,39.3,16.25,690,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.482,0,0.85
+Reggio Calabria,Calabria,38.11,15.65,530,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.654,0,0.85
+Palermo,Sicily,38.12,13.36,1216,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.549,0,0.85
+Catania,Sicily,37.51,15.09,1062,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.531,0,0.85
+Cagliari,Sardinia,39.22,9.11,421,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.566,0,0.85
+Sassari,Sardinia,40.73,8.56,484,2050,aedes_aegypti,"Dengue, yellow fever, Zika (Aedes aegypti)",0.355,0,0.85
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.6,0,0.85
+Trento,Trentino-Alto Adige,46.07,11.12,543,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.586,0,0.85
+Sondrio,Lombardy,46.17,9.87,180,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.657,0,0.85
+Aosta,Aosta Valley,45.74,7.32,124,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.698,0,0.85
+Cuneo,Piedmont,44.39,7.55,587,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.788,0,0.85
+Turin,Piedmont,45.07,7.69,2253,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.723,0,0.85
+Milan,Lombardy,45.46,9.19,3253,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.741,0,0.85
+Bergamo,Lombardy,45.69,9.67,1115,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.731,0,0.85
+Brescia,Lombardy,45.54,10.22,1265,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.713,0,0.85
+Verona,Veneto,45.44,10.99,926,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.718,0,0.85
+Venice,Veneto,45.44,12.32,853,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.701,0,0.85
+Padua,Veneto,45.41,11.88,938,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.702,0,0.85
+Treviso,Veneto,45.67,12.24,884,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.647,0,0.85
+Genoa,Liguria,44.41,8.93,822,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.731,0,0.85
+Bologna,Emilia-Romagna,44.49,11.34,1019,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.761,0,0.85
+Modena,Emilia-Romagna,44.64,10.93,706,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.759,0,0.85
+Parma,Emilia-Romagna,44.8,10.33,458,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.795,0,0.85
+Ravenna,Emilia-Romagna,44.42,12.2,388,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.787,0,0.85
+Florence,Tuscany,43.77,11.26,988,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.796,0,0.85
+Pisa,Tuscany,43.72,10.4,419,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.791,0,0.85
+Livorno,Tuscany,43.55,10.31,332,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.85,0,0.85
+Siena,Tuscany,43.32,11.33,264,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.829,0,0.85
+Perugia,Umbria,43.11,12.39,645,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.864,0,0.85
+Ancona,Marche,43.62,13.52,469,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.845,0,0.85
+L'Aquila,Abruzzo,42.36,13.4,297,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.872,0,0.85
+Rome,Lazio,41.9,12.5,4257,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.887,0,0.85
+Frosinone,Lazio,41.64,13.35,478,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.853,0,0.85
+Naples,Campania,40.85,14.27,3082,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.85,0,0.85
+Salerno,Campania,40.68,14.77,1076,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.902,0,0.85
+Bari,Apulia,41.13,16.87,1232,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.894,0,0.85
+Foggia,Apulia,41.46,15.55,605,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.903,0,0.85
+Lecce,Apulia,40.35,18.17,781,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.878,0,0.85
+Cosenza,Calabria,39.3,16.25,690,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.826,0,0.85
+Reggio Calabria,Calabria,38.11,15.65,530,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.881,0,0.85
+Palermo,Sicily,38.12,13.36,1216,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.844,0,0.85
+Catania,Sicily,37.51,15.09,1062,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.792,0,0.85
+Cagliari,Sardinia,39.22,9.11,421,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.898,0,0.85
+Sassari,Sardinia,40.73,8.56,484,2050,culex_pipiens,"West Nile virus, Usutu (Culex pipiens)",0.889,0,0.85
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.866,0,0.85
+Trento,Trentino-Alto Adige,46.07,11.12,543,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.808,0,0.85
+Sondrio,Lombardy,46.17,9.87,180,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.915,0,0.85
+Aosta,Aosta Valley,45.74,7.32,124,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.89,0,0.85
+Cuneo,Piedmont,44.39,7.55,587,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.853,0,0.85
+Turin,Piedmont,45.07,7.69,2253,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.844,0,0.85
+Milan,Lombardy,45.46,9.19,3253,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.901,0,0.85
+Bergamo,Lombardy,45.69,9.67,1115,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.825,0,0.85
+Brescia,Lombardy,45.54,10.22,1265,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.838,0,0.85
+Verona,Veneto,45.44,10.99,926,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.878,0,0.85
+Venice,Veneto,45.44,12.32,853,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.892,0,0.85
+Padua,Veneto,45.41,11.88,938,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.863,0,0.85
+Treviso,Veneto,45.67,12.24,884,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.843,0,0.85
+Genoa,Liguria,44.41,8.93,822,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.795,0,0.85
+Bologna,Emilia-Romagna,44.49,11.34,1019,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.792,0,0.85
+Modena,Emilia-Romagna,44.64,10.93,706,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.842,0,0.85
+Parma,Emilia-Romagna,44.8,10.33,458,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.818,0,0.85
+Ravenna,Emilia-Romagna,44.42,12.2,388,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.849,0,0.85
+Florence,Tuscany,43.77,11.26,988,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.802,0,0.85
+Pisa,Tuscany,43.72,10.4,419,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.705,0,0.85
+Livorno,Tuscany,43.55,10.31,332,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.789,0,0.85
+Siena,Tuscany,43.32,11.33,264,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.835,0,0.85
+Perugia,Umbria,43.11,12.39,645,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.801,0,0.85
+Ancona,Marche,43.62,13.52,469,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.834,0,0.85
+L'Aquila,Abruzzo,42.36,13.4,297,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.773,0,0.85
+Rome,Lazio,41.9,12.5,4257,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.757,0,0.85
+Frosinone,Lazio,41.64,13.35,478,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.636,0,0.85
+Naples,Campania,40.85,14.27,3082,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.528,0,0.85
+Salerno,Campania,40.68,14.77,1076,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.641,0,0.85
+Bari,Apulia,41.13,16.87,1232,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.63,0,0.85
+Foggia,Apulia,41.46,15.55,605,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.712,0,0.85
+Lecce,Apulia,40.35,18.17,781,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.577,0,0.85
+Cosenza,Calabria,39.3,16.25,690,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.427,0,0.85
+Reggio Calabria,Calabria,38.11,15.65,530,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.479,0,0.85
+Palermo,Sicily,38.12,13.36,1216,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.443,0,0.85
+Catania,Sicily,37.51,15.09,1062,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.351,0,0.85
+Cagliari,Sardinia,39.22,9.11,421,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.569,0,0.85
+Sassari,Sardinia,40.73,8.56,484,2050,ixodes_ricinus,"Lyme, tick-borne encephalitis (Ixodes ricinus)",0.551,0,0.85
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.784,0,0.85
+Trento,Trentino-Alto Adige,46.07,11.12,543,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.739,0,0.85
+Sondrio,Lombardy,46.17,9.87,180,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.823,0,0.85
+Aosta,Aosta Valley,45.74,7.32,124,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.835,0,0.85
+Cuneo,Piedmont,44.39,7.55,587,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.876,0,0.85
+Turin,Piedmont,45.07,7.69,2253,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.833,0,0.85
+Milan,Lombardy,45.46,9.19,3253,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.864,0,0.85
+Bergamo,Lombardy,45.69,9.67,1115,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.842,0,0.85
+Brescia,Lombardy,45.54,10.22,1265,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.83,0,0.85
+Verona,Veneto,45.44,10.99,926,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.841,0,0.85
+Venice,Veneto,45.44,12.32,853,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.832,0,0.85
+Padua,Veneto,45.41,11.88,938,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.826,0,0.85
+Treviso,Veneto,45.67,12.24,884,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.784,0,0.85
+Genoa,Liguria,44.41,8.93,822,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.822,0,0.85
+Bologna,Emilia-Romagna,44.49,11.34,1019,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.842,0,0.85
+Modena,Emilia-Romagna,44.64,10.93,706,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.855,0,0.85
+Parma,Emilia-Romagna,44.8,10.33,458,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.873,0,0.85
+Ravenna,Emilia-Romagna,44.42,12.2,388,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.875,0,0.85
+Florence,Tuscany,43.77,11.26,988,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.866,0,0.85
+Pisa,Tuscany,43.72,10.4,419,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.833,0,0.85
+Livorno,Tuscany,43.55,10.31,332,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.895,0,0.85
+Siena,Tuscany,43.32,11.33,264,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.896,0,0.85
+Perugia,Umbria,43.11,12.39,645,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.907,0,0.85
+Ancona,Marche,43.62,13.52,469,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.906,0,0.85
+L'Aquila,Abruzzo,42.36,13.4,297,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.902,0,0.85
+Rome,Lazio,41.9,12.5,4257,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.905,0,0.85
+Frosinone,Lazio,41.64,13.35,478,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.841,0,0.85
+Naples,Campania,40.85,14.27,3082,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.79,0,0.85
+Salerno,Campania,40.68,14.77,1076,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.866,0,0.85
+Bari,Apulia,41.13,16.87,1232,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.858,0,0.85
+Foggia,Apulia,41.46,15.55,605,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.896,0,0.85
+Lecce,Apulia,40.35,18.17,781,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.827,0,0.85
+Cosenza,Calabria,39.3,16.25,690,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.722,0,0.85
+Reggio Calabria,Calabria,38.11,15.65,530,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.769,0,0.85
+Palermo,Sicily,38.12,13.36,1216,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.738,0,0.85
+Catania,Sicily,37.51,15.09,1062,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.655,0,0.85
+Cagliari,Sardinia,39.22,9.11,421,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.83,0,0.85
+Sassari,Sardinia,40.73,8.56,484,2050,anopheles_atroparvus,Malaria — P. vivax (Anopheles atroparvus),0.818,0,0.85
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.012,0,0.85
+Trento,Trentino-Alto Adige,46.07,11.12,543,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.02,0,0.85
+Sondrio,Lombardy,46.17,9.87,180,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.021,0,0.85
+Aosta,Aosta Valley,45.74,7.32,124,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.04,0,0.85
+Cuneo,Piedmont,44.39,7.55,587,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.238,0,0.85
+Turin,Piedmont,45.07,7.69,2253,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.1,0,0.85
+Milan,Lombardy,45.46,9.19,3253,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.062,0,0.85
+Bergamo,Lombardy,45.69,9.67,1115,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.046,0,0.85
+Brescia,Lombardy,45.54,10.22,1265,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.054,0,0.85
+Verona,Veneto,45.44,10.99,926,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.061,0,0.85
+Venice,Veneto,45.44,12.32,853,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.059,0,0.85
+Padua,Veneto,45.41,11.88,938,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.062,0,0.85
+Treviso,Veneto,45.67,12.24,884,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.04,0,0.85
+Genoa,Liguria,44.41,8.93,822,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.213,0,0.85
+Bologna,Emilia-Romagna,44.49,11.34,1019,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.209,0,0.85
+Modena,Emilia-Romagna,44.64,10.93,706,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.175,0,0.85
+Parma,Emilia-Romagna,44.8,10.33,458,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.158,0,0.85
+Ravenna,Emilia-Romagna,44.42,12.2,388,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.231,0,0.85
+Florence,Tuscany,43.77,11.26,988,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.398,0,0.85
+Pisa,Tuscany,43.72,10.4,419,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.419,0,0.85
+Livorno,Tuscany,43.55,10.31,332,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.497,0,0.85
+Siena,Tuscany,43.32,11.33,264,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.524,0,0.85
+Perugia,Umbria,43.11,12.39,645,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.606,0,0.85
+Ancona,Marche,43.62,13.52,469,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.47,0,0.85
+L'Aquila,Abruzzo,42.36,13.4,297,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.72,0,0.85
+Rome,Lazio,41.9,12.5,4257,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.772,0,0.85
+Frosinone,Lazio,41.64,13.35,478,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.771,0,0.85
+Naples,Campania,40.85,14.27,3082,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.826,0,0.85
+Salerno,Campania,40.68,14.77,1076,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.86,0,0.85
+Bari,Apulia,41.13,16.87,1232,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.846,0,0.85
+Foggia,Apulia,41.46,15.55,605,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.823,0,0.85
+Lecce,Apulia,40.35,18.17,781,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.85,0,0.85
+Cosenza,Calabria,39.3,16.25,690,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.856,0,0.85
+Reggio Calabria,Calabria,38.11,15.65,530,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.924,0,0.85
+Palermo,Sicily,38.12,13.36,1216,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.877,0,0.85
+Catania,Sicily,37.51,15.09,1062,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.865,0,0.85
+Cagliari,Sardinia,39.22,9.11,421,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.891,0,0.85
+Sassari,Sardinia,40.73,8.56,484,2050,phlebotomus_papatasi,Leishmaniasis (Phlebotomus papatasi),0.88,0,0.85
+Bolzano,Trentino-Alto Adige,46.5,11.35,530,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.077,0,0.85
+Trento,Trentino-Alto Adige,46.07,11.12,543,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.127,0,0.85
+Sondrio,Lombardy,46.17,9.87,180,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.123,0,0.85
+Aosta,Aosta Valley,45.74,7.32,124,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.211,0,0.85
+Cuneo,Piedmont,44.39,7.55,587,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.645,0,0.85
+Turin,Piedmont,45.07,7.69,2253,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.407,0,0.85
+Milan,Lombardy,45.46,9.19,3253,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.293,0,0.85
+Bergamo,Lombardy,45.69,9.67,1115,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.229,0,0.85
+Brescia,Lombardy,45.54,10.22,1265,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.264,0,0.85
+Verona,Veneto,45.44,10.99,926,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.293,0,0.85
+Venice,Veneto,45.44,12.32,853,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.288,0,0.85
+Padua,Veneto,45.41,11.88,938,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.296,0,0.85
+Treviso,Veneto,45.67,12.24,884,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.216,0,0.85
+Genoa,Liguria,44.41,8.93,822,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.608,0,0.85
+Bologna,Emilia-Romagna,44.49,11.34,1019,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.602,0,0.85
+Modena,Emilia-Romagna,44.64,10.93,706,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.556,0,0.85
+Parma,Emilia-Romagna,44.8,10.33,458,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.522,0,0.85
+Ravenna,Emilia-Romagna,44.42,12.2,388,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.636,0,0.85
+Florence,Tuscany,43.77,11.26,988,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.781,0,0.85
+Pisa,Tuscany,43.72,10.4,419,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.78,0,0.85
+Livorno,Tuscany,43.55,10.31,332,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.84,0,0.85
+Siena,Tuscany,43.32,11.33,264,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.858,0,0.85
+Perugia,Umbria,43.11,12.39,645,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.892,0,0.85
+Ancona,Marche,43.62,13.52,469,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.832,0,0.85
+L'Aquila,Abruzzo,42.36,13.4,297,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.928,0,0.85
+Rome,Lazio,41.9,12.5,4257,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.941,0,0.85
+Frosinone,Lazio,41.64,13.35,478,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.911,0,0.85
+Naples,Campania,40.85,14.27,3082,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.886,0,0.85
+Salerno,Campania,40.68,14.77,1076,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.929,0,0.85
+Bari,Apulia,41.13,16.87,1232,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.924,0,0.85
+Foggia,Apulia,41.46,15.55,605,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.943,0,0.85
+Lecce,Apulia,40.35,18.17,781,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.907,0,0.85
+Cosenza,Calabria,39.3,16.25,690,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.835,0,0.85
+Reggio Calabria,Calabria,38.11,15.65,530,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.845,0,0.85
+Palermo,Sicily,38.12,13.36,1216,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.842,0,0.85
+Catania,Sicily,37.51,15.09,1062,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.774,0,0.85
+Cagliari,Sardinia,39.22,9.11,421,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.904,0,0.85
+Sassari,Sardinia,40.73,8.56,484,2050,hyalomma_marginatum,Crimean-Congo HF (Hyalomma marginatum),0.896,0,0.85

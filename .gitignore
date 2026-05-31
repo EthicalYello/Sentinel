@@ -1,32 +1,32 @@
 # Python
 __pycache__/
 *.py[cod]
-*.egg-info/
+*$py.class
 .venv/
 venv/
-.env
 .python-version
 
-# Data (we re-download in the pipeline; no need to version)
-data/raw/*
-!data/raw/.gitkeep
+# Streamlit
+.streamlit/secrets.toml
 
-# Models — keep small final ones, not training intermediates
-models/*.tmp
-models/checkpoints/
-
-# Notebooks
-.ipynb_checkpoints/
-*.ipynb_meta
+# IDE
+.vscode/
+.idea/
+*.swp
 
 # OS
 .DS_Store
 Thumbs.db
 
-# IDEs
-.vscode/
-.idea/
-*.swp
+# Data (regeneratable via data/ingest.py)
+# Keep processed/ in git for Streamlit Cloud deployment — comment out if size is an issue
+# data/processed/
 
-# Streamlit
-.streamlit/secrets.toml
+# Raw data dumps
+data/raw/
+
+# Trained models
+models/*.joblib
+
+# Outputs
+.ipynb_checkpoints/

@@ -1,77 +1,117 @@
-# Sentinel — Climate-Driven Disease Early Warning System
+# AcoustIQ — A weather forecast, for outbreaks.
 
 A Capgemini Tech4Positive Futures 2026 prototype.
 
-Predicts where climate-driven vector-borne diseases will become locally established 6–12 months ahead, at admin-2 (province) resolution, and bundles each prediction with an executable response plan.
+AcoustIQ predicts where climate-driven vector-borne diseases will become locally
+established 6–12 months ahead, at province-level resolution, and bundles each
+prediction with an executable response plan.
 
-## Demo scope (10-day build)
+**Make it real.**
 
-- **Country:** Italy (designed for EU-wide extension)
-- **Pathogens:** Dengue (Aedes albopictus) — full pipeline. Lyme (Ixodes ricinus) — second layer demonstrating extensibility.
-- **Sensing:** One working Raspberry Pi acoustic trap, classifying mosquito wingbeats live on stage.
-- **Frontend:** Streamlit web app, deployed to Streamlit Community Cloud.
-- **Intelligence:** Claude-powered clinician interface translating risk surfaces into locally-relevant guidance.
+## What's in this prototype
 
-## Repo layout
-
-```
-sentinel/
-├── data/
-│   ├── raw/            # Downloaded source data (gitignored)
-│   └── processed/      # Cleaned, joined, model-ready data
-├── notebooks/          # Exploratory analysis (Jupyter)
-├── models/             # Trained models, saved as .pkl or .joblib
-├── app/                # Streamlit app
-│   ├── streamlit_app.py
-│   ├── components/
-│   └── data_loader.py
-├── acoustic/           # Pi trap code (separate deployment)
-│   ├── classifier.py
-│   ├── audio_capture.py
-│   └── README.md
-└── docs/               # Pitch deck, architecture diagrams, partner emails
-```
-
-## Team roles (10-day sprint)
-
-| Role | Owner | Days | Outputs |
-|------|-------|------|---------|
-| Data + modelling | Person A | 1–4, 7 | ECDC VectorNet ingestion, niche model for both pathogens, risk surfaces |
-| Frontend + LLM | Person B | 5–8 | Streamlit app, map view, clinician interface, response plans |
-| Acoustic trap | Person C | 1–9 | Working Pi-based mosquito classifier, demo prop |
-| Pitch & coordination | Sheebu | All | Deck, partner outreach, demo script, project glue |
-
-If you have only 2 people, Person B also owns the trap and we lengthen Days 5–8.
-
-## Day-by-day milestones
-
-- **Day 1:** Repo cloned, data sources identified, hardware ordered, Streamlit hello-world deployed.
-- **Day 2:** ECDC VectorNet data loaded for Italy. Climate suitability map sourced.
-- **Day 3:** Aedes albopictus risk model trained, validated, risk surface generated.
-- **Day 4:** Risk surface visible in Streamlit map. Lyme pipeline started.
-- **Day 5:** Clinician LLM interface working. Response plan templates written.
-- **Day 6:** Lyme layer added. Postcode lookup working.
-- **Day 7:** Parametric trigger demo wired up. Acoustic classifier on Pi.
-- **Day 8:** Full end-to-end rehearsal. Identify and fix breakage.
-- **Day 9:** Pitch deck final, dress rehearsal, time the demo.
-- **Day 10:** Buffer. No new features. Polish only.
+- **Risk Map** — interactive map of vector establishment probability for 7
+  climate-sensitive pathogens across 38 Italian provinces, under present, 2030,
+  and 2050 climate scenarios.
+- **Clinician Briefing** — persona-aware (GP / ED / public health / vet / NGO)
+  clinical guidance, generated in real time by the Anthropic Claude API.
+- **Acoustic Recognition** — mosquito species identification from wingbeat
+  audio. Synthesised samples at species-characteristic frequencies.
+- **Response Cascade** — the full trigger-to-action journey: stakeholder map,
+  AI-generated briefing packs, dispatch ledger, pre-positioning logistics,
+  parametric finance trigger.
+- **Architecture** — the 5-layer system: Sense → Forecast → Synthesise →
+  Deliver → Act.
 
 ## Quickstart
 
 ```bash
 git clone <repo-url>
-cd sentinel
+cd acoustiq
 python -m venv .venv
-source .venv/bin/activate  # on Windows: .venv\Scripts\activate
+source .venv/bin/activate  # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+
+# Build the dataset and risk surfaces
+python data/ingest.py
+
+# Run the app
 streamlit run app/streamlit_app.py
 ```
 
-## Partners we are engaging
+## Enabling Claude-generated briefings
 
-- **Wellcome Climate & Health Team** (funder)
-- **LSHTM Logan Group / Global Vector Hub** (research)
-- **ECDC VectorNet** (data + operational)
-- **HISP Centre / DHIS2** (deployment integration)
+The app has graceful fallback to templated briefings, so it runs out-of-the-box.
+To enable real Claude-generated content:
 
-See `docs/partner_emails/` for outreach drafts.
+### Local development
+```bash
+export ANTHROPIC_API_KEY=sk-ant-...
+```
+
+### Streamlit Cloud
+1. Go to https://share.streamlit.io/
+2. Open your AcoustIQ app
+3. Click the **⋮** menu → **Settings** → **Secrets**
+4. Add:
+   ```
+   ANTHROPIC_API_KEY = "sk-ant-..."
+   ```
+5. Save. The app restarts automatically.
+
+You'll know it's working when the Clinician Briefing page shows
+"✦ Briefing generated by Claude" after you click the generate button.
+
+## Repo layout
+
+```
+acoustiq/
+├── README.md
+├── requirements.txt
+├── .streamlit/
+│   └── config.toml          # Capgemini brand theming
+├── data/
+│   ├── ingest.py            # Build feature table + risk surfaces
+│   └── processed/           # Generated outputs (gitignored)
+├── models/
+│   └── train.py             # Niche model training
+├── app/
+│   ├── streamlit_app.py     # Main app (6 pages)
+│   ├── llm.py               # Claude wrapper with fallback
+│   └── components/
+│       ├── theme.py         # Capgemini brand CSS
+│       └── audio.py         # Wingbeat synthesis + classification
+└── docs/                    # Pitch deck, partner emails, etc.
+```
+
+## Partners
+
+- **University of Exeter** — Global Systems Institute and European Centre for
+  Environment and Human Health. Scientific anchor for ecological niche
+  modelling and impact assessment.
+- **ECDC VectorNet** — data source and operational integration target.
+- **DHIS2 / HISP Centre** — community of practice and LMIC deployment target.
+
+## Team
+
+Capgemini Financial Services SBU UK, T4PF 2026:
+
+- Sheebu Chopra — Project Lead
+- Devshree Narware — Pitch & Design Lead
+- Vinit Shetty — Tech Lead & Content
+- Kartikeya Khati — Partnerships & Architecture
+
+## Honest limitations
+
+- **Climate data** in this prototype is synthesised following published
+  Mediterranean latitudinal gradients. Production deployment uses raw
+  ERA5-Land 0.1° rasters from Copernicus CDS.
+- **Acoustic recognition** uses synthesised audio at species-characteristic
+  frequencies. Production uses a TFLite classifier trained on the HumBug
+  dataset (Oxford) running on a Raspberry Pi Zero with a USB microphone.
+- **Response actions** in the cascade view are simulated. Production
+  integration pushes to DHIS2, triggers parametric insurance smart
+  contracts, and dispatches via national health system channels.
+
+The science, the architecture, and the integration paths are real. The data
+and hardware are stand-ins for the prototype.
